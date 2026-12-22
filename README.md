@@ -22,6 +22,7 @@ A contact-form backend using Cloudflare Workers remains planned and is not yet r
 - `CHANGELOG.md` — release history, including the Netlify-to-Cloudflare Pages migration and Porkbun custom-domain configuration.
 - `AUDIT_LOG.md` — recent implementation and visual-change history.
 - `TODO.md` — outstanding product, content, deployment, and repository tasks.
+- `docs/workbooks/solar_project_execution_tracker_1500_households.xlsx` — household project execution tracker workbook.
 - `_redirects` — route redirect configuration retained with the site assets.
 
 ## Local site structure
