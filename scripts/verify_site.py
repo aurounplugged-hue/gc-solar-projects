@@ -54,6 +54,10 @@ for name in ("index.html", "projects.html"):
         if local and not target_path.exists() and not (html_path and html_path.is_file()):
             fail(f"{name} local target missing: {target}")
 
+index_html = (root / "index.html").read_text(encoding="utf-8")
+if 'class="hero-metric"' not in index_html: fail("index.html missing critical .hero-metric")
+if "142 kW+" not in index_html: fail("index.html missing 142 kW+ hero metric")
+
 if errors:
     print("\n".join("FAIL: " + error for error in errors)); sys.exit(1)
 print("PASS: site integrity, headers, links, and leakage checks")
